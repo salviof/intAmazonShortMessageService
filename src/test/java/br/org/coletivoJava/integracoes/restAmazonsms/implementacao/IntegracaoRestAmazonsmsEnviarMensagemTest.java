@@ -29,7 +29,7 @@ public class IntegracaoRestAmazonsmsEnviarMensagemTest extends TestesApiRest {
     public void testExecutarAcao() {
         try {
             SBCore.configurar(new ConfiguradorCoreShortMessageService(), SBCore.ESTADO_APP.DESENVOLVIMENTO);
-            ItfRespostaWebServiceSimples resposta = FabIntegracaoSMS.ENVIAR_MENSAGEM.getAcao("+553197140804", "Teste 2").getResposta();
+            ItfRespostaWebServiceSimples resposta = FabIntegracaoSMS.ENVIAR_MENSAGEM.getAcao("+5531984178550", "Teste 2").getResposta();
             Assert.notNull(resposta, "A resposta foi nula");
 
             if (!resposta.isSucesso()) {
