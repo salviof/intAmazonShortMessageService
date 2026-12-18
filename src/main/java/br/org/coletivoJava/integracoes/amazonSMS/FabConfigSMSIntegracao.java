@@ -17,7 +17,8 @@ public enum FabConfigSMSIntegracao implements ItfFabConfigModulo {
     @InfoPropriedadeConfigRestIntegracao(tipoPropriedade = FabPropriedadeModuloIntegracaoOauth.CHAVE_PUBLICA)
     CHAVE_PUBLICA,
     @InfoPropriedadeConfigRestIntegracao(tipoPropriedade = FabPropriedadeModuloIntegracaoOauth.CHAVE_PRIVADA)
-    CHAVE_PRIVADA;
+    CHAVE_PRIVADA,
+    TELEFONE_TESTES;
 
     @Override
     public String getValorPadrao() {
